@@ -1,0 +1,17 @@
+{
+  "itemGroup.mic_grid_loader.main": "MIC Grid Loader",
+  "block.mic_grid_loader.electric_chunk_loader": "Electric Chunk Loader",
+  "item.mic_grid_loader.electric_chunk_loader.tooltip.summary": "Loads a square area of chunks that grows with the electrical _power_ delivered from the grid. Powered through a _Device Connector_ placed on it.",
+  "mic_grid_loader.gui.goggles.loader_stats": "Electric Chunk Loader:",
+  "mic_grid_loader.gui.goggles.power_draw": "Power Draw: %sW",
+  "mic_grid_loader.gui.goggles.radius": "Loading Area: %s×%s chunks",
+  "mic_grid_loader.gui.goggles.insufficient": "Insufficient Power (requires %sW)",
+  "mic_grid_loader.gui.goggles.next_radius": "Next area at %sW",
+  "mic_grid_loader.ponder.electric_chunk_loader_basic.header": "Basic Usage of the Electric Chunk Loader",
+  "mic_grid_loader.ponder.electric_chunk_loader_basic.text_1": "The chunk loader keeps the current chunk loaded when given electrical power",
+  "mic_grid_loader.ponder.electric_chunk_loader_basic.text_2": "It does not work when the provided power is too low",
+  "mic_grid_loader.ponder.electric_chunk_loader_basic.text_3": "The loaded range grows with the amount of power provided...",
+  "mic_grid_loader.ponder.electric_chunk_loader_basic.text_4": "...but a longer range requires more power: every loaded chunk costs 100W by default",
+  "mic_grid_loader.ponder.electric_chunk_loader_basic.text_5": "When wearing Engineers' Goggles, the player can see the loader's power draw and loaded range",
+  "mic_grid_loader.ponder.electric_chunk_loader_basic.text_6": "Chunk loaders can also attach to Train Stations, loading a 3×3 area around them when a train arrives"
+}

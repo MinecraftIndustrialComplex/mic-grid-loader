@@ -1,0 +1,37 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "key": {
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "R": {
+      "item": "minecraft:respawn_anchor"
+    },
+    "M": {
+      "item": "powergrid:magnet"
+    },
+    "W": {
+      "item": "powergrid:copper_coil"
+    },
+    "C": {
+      "item": "powergrid:conductive_casing"
+    },
+    "P": {
+      "item": "powergrid:diode"
+    },
+    "S": {
+      "item": "powergrid:transformer_core"
+    }
+  },
+  "pattern": [
+    "GGGGG",
+    "G M G",
+    "GMRMG",
+    "CPPPC",
+    "CWSWC"
+  ],
+  "result": {
+    "id": "mic_grid_loader:electric_chunk_loader"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "mic_grid_loader:blocks/electric_chunk_loader",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mic_grid_loader:electric_chunk_loader"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

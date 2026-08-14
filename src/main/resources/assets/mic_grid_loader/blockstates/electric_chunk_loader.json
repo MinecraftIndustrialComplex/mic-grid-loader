@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "mic_grid_loader:block/electric_chunk_loader/block"
+    },
+    "facing=down": {
+      "model": "mic_grid_loader:block/electric_chunk_loader/block",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "mic_grid_loader:block/electric_chunk_loader/block",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "mic_grid_loader:block/electric_chunk_loader/block",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mic_grid_loader:block/electric_chunk_loader/block",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "mic_grid_loader:block/electric_chunk_loader/block",
+      "x": 90,
+      "y": 270
+    }
+  }
+}
